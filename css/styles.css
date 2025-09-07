@@ -48,7 +48,7 @@ body {
   text-decoration: none;
 }
 
-/* Images */
+/* Images - display: block для всіх зображень */
 img {
   display: block;
   max-width: 100%;
@@ -273,11 +273,9 @@ img {
 }
 
 .portfolio-card-content {
-  padding: 32px 0;
+  padding: 32px 16px;
   border: 1px solid var(--accent);
   border-top: none;
-  padding-left: 16px;
-  padding-right: 16px;
 }
 
 /* Footer */
