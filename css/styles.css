@@ -24,6 +24,17 @@ body {
   letter-spacing: 0.02em;
 }
 
+/* Reset margins for all headings and paragraphs */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
 /* Utility classes */
 .visually-hidden {
   position: absolute;
@@ -92,7 +103,6 @@ img {
   line-height: 1.5;
   color: var(--text);
   letter-spacing: 0.02em;
-  margin: 0;
 }
 
 /* Header */
@@ -146,6 +156,10 @@ img {
   color: var(--pressed-state);
 }
 
+.address {
+  font-style: normal; /* Убираем курсив для адреса */
+}
+
 .address-list {
   display: flex;
   gap: 40px;
@@ -156,6 +170,7 @@ img {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
+  font-style: normal; /* Убираем курсив для ссылок адреса */
 }
 
 .address-link:hover,
